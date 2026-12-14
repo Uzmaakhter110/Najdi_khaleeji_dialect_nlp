@@ -1,0 +1,3 @@
+.git
+git branch -M main
+git push -u origin maingit remote add origin https://github.com/Uzmaakhter110/Najdi_khaleeji_dialect_nlp
